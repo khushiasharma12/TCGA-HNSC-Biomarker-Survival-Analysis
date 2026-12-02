@@ -20,11 +20,11 @@ Head and Neck Squamous Cell Carcinoma (HNSC) is one of the most common cancers s
 4. **Pathway & Interaction Networks (`Step4_Reactome_Pathways` & `Step4_STRING_Network`):** Analyzing 25 core HNSC oncogenes (`MYC`, `CCND1`, `EGFR`, `ERBB2`, `PIK3CA`, `MET`, `FGFR1`, `HRAS`, `KRAS`, `NRAS`, `AKT1`, `CDK4`, `CDK6`, `MDM2`, `BCL2`, `STAT3`, `NOTCH1`, `TP63`, `SOX2`, `TERT`, `AURKA`, `BIRC5`, `PCNA`, `MMP1`, `PLAU`) highlighted strong protein-protein interactions and enrichment in receptor tyrosine kinase and cell-cycle signaling pathways.
 
 ## Repository Contents
-* `Step1_PCNA_BoxPlot` - TCGA HNSC Tumor vs. Normal expression plot for `PCNA`.
-* `Step2_ERBB2_Survival` - Kaplan-Meier overall survival curve for `ERBB2` (*p* = 0.023).
-* `Step3_OncoPrint` - Somatic mutation and copy-number alteration chart across 523 HNSC samples.
-* `Step4_Reactome_Pathways` - Enrichr Reactome pathway enrichment bar chart.
-* `Step4_STRING_Network` - STRING-db *Homo sapiens* protein-protein interaction network.
+* `ST1_PCNA_BoxPlot` - TCGA HNSC Tumor vs. Normal expression plot for `PCNA`.
+* `ST2_ERBB2_Survival` - Kaplan-Meier overall survival curve for `ERBB2` (*p* = 0.023).
+* `ST3_OncoPrint` - Somatic mutation and copy-number alteration chart across 523 HNSC samples.
+* `ST4_Reactome_Pathways` - Enrichr Reactome pathway enrichment bar chart.
+* `ST_STRING_Network` - STRING-db *Homo sapiens* protein-protein interaction network.
 
 ## What I Learned & Future Scope
 * **Key Takeaways:** Learned how to query large-scale clinical cancer cohorts (TCGA), interpret Kaplan-Meier log-rank *p*-values, distinguish copy-number-driven vs. expression-driven oncogenes, and connect gene lists to biological signaling pathways.
