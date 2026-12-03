@@ -23,8 +23,8 @@ Head and Neck Squamous Cell Carcinoma (HNSC) is one of the most common cancers s
 * `ST1_PCNA_BoxPlot` - TCGA HNSC Tumor vs. Normal expression plot for `PCNA`.
 * `ST2_ERBB2_Survival` - Kaplan-Meier overall survival curve for `ERBB2` (*p* = 0.023).
 * `ST3_OncoPrint` - Somatic mutation and copy-number alteration chart across 523 HNSC samples.
-* `ST4_Reactome_Pathways` - Enrichr Reactome pathway enrichment bar chart.
-* `ST_STRING_Network` - STRING-db *Homo sapiens* protein-protein interaction network.
+* `ST4a_Reactome_Pathways` - Enrichr Reactome pathway enrichment bar chart.
+* `ST4b_STRING_Network` - STRING-db *Homo sapiens* protein-protein interaction network.
 
 ## What I Learned & Future Scope
 * **Key Takeaways:** Learned how to query large-scale clinical cancer cohorts (TCGA), interpret Kaplan-Meier log-rank *p*-values, distinguish copy-number-driven vs. expression-driven oncogenes, and connect gene lists to biological signaling pathways.
