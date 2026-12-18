@@ -29,4 +29,4 @@ Using UALCAN,cBioPortal,Enrichr,and STRING-db,the study examines selected molecu
 
 ## What I Learned & Future Scope
 * **Key Takeaways:** Learned how to query large-scale clinical cancer cohorts (TCGA), interpret Kaplan-Meier log-rank *p*-values, distinguish copy-number-driven vs. expression-driven oncogenes, and connect gene lists to biological signaling pathways.
-* **Future Scope:** Reproduce the differential expression and survival workflows programmatically using **R** (`DESeq2`, `survival`) and **Python** (`Pandas`) on raw TCGA count matrices.
+* **Future Scope:** Extend the current web-based analysis into a reproducible computational workflow using R (DESeq2 and survival analysis) and Python (Pandas), enabling independent processing of TCGA expression count matrices, statistical validation, and systematic visualization of molecular findings.
