@@ -6,7 +6,7 @@ Using UALCAN,cBioPortal,Enrichr,and STRING-db,the study examines selected molecu
 
 ## Tools & Databases Used
 * **UALCAN:** Tumor vs. Normal gene expression and Kaplan-Meier overall survival analysis (TCGA HNSC dataset).
-* **cBioPortal:** Somatic mutation and copy-number alteration (GISTIC) OncoPrint profiling (TCGA PanCancer Atlas, *n* = 523 samples).
+* **cBioPortal:** Somatic mutation and copy-number alteration (GISTIC) OncoPrint profiling (TCGA PanCancer Atlas,HNSC Cohort *n* = 523 cases.
 * **Enrichr:** Pathway enrichment analysis using the **Reactome Pathways** database.
 * **STRING-db:** Protein-protein interaction (PPI) network mapping (*Homo sapiens*).
 
@@ -17,8 +17,9 @@ Using UALCAN,cBioPortal,Enrichr,and STRING-db,the study examines selected molecu
    * **CCND1:** 24%
    * **MMP1:** 6%
    * **ERBB2:** 3%
-   * **PCNA:** 0.8% (PCNA showed a low copy-number alteration frequency (0.8%), despite its elevated expression in primary tumours, suggesting that its overexpression may not be primarily associated with frequent DNA-level amplification.) 
-4. **Pathway & Interaction Networks (`Step4_Reactome_Pathways` & `Step4_STRING_Network`):** Analyzing 25 core HNSC oncogenes (`MYC`, `CCND1`, `EGFR`, `ERBB2`, `PIK3CA`, `MET`, `FGFR1`, `HRAS`, `KRAS`, `NRAS`, `AKT1`, `CDK4`, `CDK6`, `MDM2`, `BCL2`, `STAT3`, `NOTCH1`, `TP63`, `SOX2`, `TERT`, `AURKA`, `BIRC5`, `PCNA`, `MMP1`, `PLAU`) highlighted strong protein-protein interactions and enrichment in receptor tyrosine kinase and cell-cycle signaling pathways.
+   * **PCNA:** 0.8% (despite elevated expression in primary tumours, suggesting that its overexpression may not be primarily associated with frequent DNA-level amplification).
+   
+  4. **Pathway & Interaction Networks (`Step4_Reactome_Pathways` & `Step4_STRING_Network`):** Analyzing 25 core HNSC oncogenes (`MYC`, `CCND1`, `EGFR`, `ERBB2`, `PIK3CA`, `MET`, `FGFR1`, `HRAS`, `KRAS`, `NRAS`, `AKT1`, `CDK4`, `CDK6`, `MDM2`, `BCL2`, `STAT3`, `NOTCH1`, `TP63`, `SOX2`, `TERT`, `AURKA`, `BIRC5`, `PCNA`, `MMP1`, `PLAU`) highlighted strong protein-protein interactions and enrichment in receptor tyrosine kinase and cell-cycle signaling pathways.
 
 ## Repository Contents
 * `ST1_PCNA_BoxPlot` - TCGA HNSC Tumor vs. Normal expression plot for `PCNA`.
