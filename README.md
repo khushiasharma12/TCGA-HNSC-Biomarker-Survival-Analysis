@@ -1,7 +1,8 @@
 # Multi-Omics Biomarker, Survival, and Pathway Analysis in Head and Neck Cancer (HNSC)
 
 ## Project Overview
-Head and Neck Squamous Cell Carcinoma (HNSC) is one of the most common cancers seen in clinical practice in India. In this project, I analyzed public gene expression, patient survival, and mutation datasets from **The Cancer Genome Atlas (TCGA)** to study key biomarkers and disrupted pathways in HNSC.
+Head and Neck Squamous Cell Carcinoma (HNSCC) is a major cancer type with considerable molecular heterogeneity. This project presents an integrative in-silico analysis of publicly available TCGA-HNSC datasets to investigate gene expression patterns, survival associations, somatic mutations, copy-number alterations, and molecular interaction networks.
+Using UALCAN,cBioPortal,Enrichr,and STRING-db,the study examines selected molecular biomarkers and explores their associations with patient survival and cancer-related signalling pathways.
 
 ## Tools & Databases Used
 * **UALCAN:** Tumor vs. Normal gene expression and Kaplan-Meier overall survival analysis (TCGA HNSC dataset).
@@ -11,7 +12,7 @@ Head and Neck Squamous Cell Carcinoma (HNSC) is one of the most common cancers s
 
 ## Key Findings
 1. **Differential Expression (`Step1_PCNA_BoxPlot`):** `PCNA` showed higher expression in primary HNSC tumors (*n* = 520) compared to normal tissue (*n* = 44).
-2. **Survival Analysis (`Step2_ERBB2_Survival`):** High vs. low expression of `ERBB2` showed a statistically significant difference in overall patient survival (**Logrank *p* = 0.023**).
+2. **Survival Analysis (`Step2_ERBB2_Survival`):** ERBB2 expression groups showed a statistically significant association with overall survival (log-rank p = 0.023).
 3. **Mutation & Copy-Number Alterations (`Step3_OncoPrint`):** Across 523 TCGA PanCancer Atlas HNSC cases, genetic alterations (mostly gene amplifications) were found in:
    * **CCND1:** 24%
    * **MMP1:** 6%
